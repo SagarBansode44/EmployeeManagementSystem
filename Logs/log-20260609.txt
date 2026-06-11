@@ -1,0 +1,60 @@
+2026-06-09 14:23:25.171 -05:00 [INF] User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-09 14:23:25.842 -05:00 [INF] Now listening on: https://localhost:7025
+2026-06-09 14:23:25.844 -05:00 [INF] Now listening on: http://localhost:5070
+2026-06-09 14:23:26.208 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-09 14:23:26.209 -05:00 [INF] Hosting environment: Development
+2026-06-09 14:23:26.209 -05:00 [INF] Content root path: C:\common\Project\EmployeeManagementSystem
+2026-06-09 14:23:27.246 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/swagger/index.html - null null
+2026-06-09 14:23:27.715 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/swagger/index.html - 200 null text/html;charset=utf-8 498.0887ms
+2026-06-09 14:23:27.714 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-09 14:23:27.757 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/_vs/browserLink - null null
+2026-06-09 14:23:27.769 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 51.6684ms
+2026-06-09 14:23:27.891 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 134.3435ms
+2026-06-09 14:23:28.081 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/swagger/v1/swagger.json - null null
+2026-06-09 14:23:28.094 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/swagger/favicon-32x32.png - null null
+2026-06-09 14:23:28.110 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Employee" for actions - EmployeeManagementSystem.Controllers.EmployeeController.AddEmployees (EmployeeManagementSystem),EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-09 14:23:28.118 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 36.8546ms
+2026-06-09 14:23:28.119 -05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-06-09 14:23:28.119 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/swagger/favicon-32x32.png - 200 628 image/png 24.6387ms
+2026-06-09 14:24:49.744 -05:00 [INF] User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-09 14:24:50.212 -05:00 [INF] Now listening on: https://localhost:7025
+2026-06-09 14:24:50.213 -05:00 [INF] Now listening on: http://localhost:5070
+2026-06-09 14:24:50.377 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-09 14:24:50.378 -05:00 [INF] Hosting environment: Development
+2026-06-09 14:24:50.378 -05:00 [INF] Content root path: C:\common\Project\EmployeeManagementSystem
+2026-06-09 14:24:51.066 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/swagger/index.html - null null
+2026-06-09 14:24:51.487 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/swagger/index.html - 200 null text/html;charset=utf-8 444.8193ms
+2026-06-09 14:24:51.495 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/_vs/browserLink - null null
+2026-06-09 14:24:51.495 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-09 14:24:51.510 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 14.4699ms
+2026-06-09 14:24:51.607 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/_vs/browserLink - 200 null text/javascript; charset=UTF-8 112.3189ms
+2026-06-09 14:24:51.696 -05:00 [INF] Request starting HTTP/2 GET https://localhost:7025/swagger/v1/swagger.json - null null
+2026-06-09 14:24:51.738 -05:00 [INF] Request finished HTTP/2 GET https://localhost:7025/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 41.9884ms
+2026-06-09 14:25:31.740 -05:00 [INF] Request starting HTTP/2 POST https://localhost:7025/api/Employee/Test - application/json 78
+2026-06-09 14:25:31.882 -05:00 [INF] Executing endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:25:31.937 -05:00 [INF] Route matched with {action = "Create", controller = "Employee"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(EmployeeManagementSystem.DTOs.EmployeeDto) on controller EmployeeManagementSystem.Controllers.EmployeeController (EmployeeManagementSystem).
+2026-06-09 14:25:50.375 -05:00 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-06-09 14:25:50.383 -05:00 [INF] Executed action EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem) in 18437.7621ms
+2026-06-09 14:25:50.383 -05:00 [INF] Executed endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:25:50.386 -05:00 [INF] Request finished HTTP/2 POST https://localhost:7025/api/Employee/Test - 200 0 null 18646.3751ms
+2026-06-09 14:25:55.655 -05:00 [INF] Request starting HTTP/2 POST https://localhost:7025/api/Employee/Test - application/json 72
+2026-06-09 14:25:55.660 -05:00 [INF] Executing endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:25:55.660 -05:00 [INF] Route matched with {action = "Create", controller = "Employee"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(EmployeeManagementSystem.DTOs.EmployeeDto) on controller EmployeeManagementSystem.Controllers.EmployeeController (EmployeeManagementSystem).
+2026-06-09 14:25:57.367 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-06-09 14:25:57.417 -05:00 [INF] Executed action EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem) in 1756.0377ms
+2026-06-09 14:25:57.417 -05:00 [INF] Executed endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:25:57.417 -05:00 [INF] Request finished HTTP/2 POST https://localhost:7025/api/Employee/Test - 400 null application/problem+json; charset=utf-8 1762.0098ms
+2026-06-09 14:26:00.825 -05:00 [INF] Request starting HTTP/2 POST https://localhost:7025/api/Employee/Test - application/json 72
+2026-06-09 14:26:00.830 -05:00 [INF] Executing endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:26:00.830 -05:00 [INF] Route matched with {action = "Create", controller = "Employee"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create(EmployeeManagementSystem.DTOs.EmployeeDto) on controller EmployeeManagementSystem.Controllers.EmployeeController (EmployeeManagementSystem).
+2026-06-09 14:26:09.053 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-06-09 14:26:09.053 -05:00 [INF] Executed action EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem) in 8223.1314ms
+2026-06-09 14:26:09.053 -05:00 [INF] Executed endpoint 'EmployeeManagementSystem.Controllers.EmployeeController.Create (EmployeeManagementSystem)'
+2026-06-09 14:26:15.051 -05:00 [INF] Request finished HTTP/2 POST https://localhost:7025/api/Employee/Test - 400 null application/problem+json; charset=utf-8 14226.3955ms
