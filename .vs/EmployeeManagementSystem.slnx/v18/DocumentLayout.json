@@ -97,7 +97,7 @@
               "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
               "ToolTip": "C:\\common\\Project\\EmployeeManagementSystem\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAApwBwAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvyAAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T19:21:31.63Z",
               "IsPinned": true,
@@ -127,8 +127,7 @@
               "ViewState": "AgIAABcAAAAAAAAAAAD4vxsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T18:45:40.258Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -141,8 +140,7 @@
               "ViewState": "AgIAAAoAAAAAAAAAAAD4vw4AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T14:27:01.594Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -194,8 +192,7 @@
               "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAWwB8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:37:46.822Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T17:37:46.822Z"
             },
             {
               "$type": "Document",
