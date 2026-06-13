@@ -165,3 +165,4 @@ C:\common\Project\EmployeeManagementSystem\bin\Debug\net8.0\System.IO.Pipelines.
 C:\common\Project\EmployeeManagementSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
 C:\common\Project\EmployeeManagementSystem\bin\Debug\net8.0\System.Text.Json.dll
 C:\common\Project\EmployeeManagementSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\common\Project\EmployeeManagementSystem\obj\Debug\net8.0\EmployeeManagementSystem.sourcelink.json
